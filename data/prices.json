@@ -1,0 +1,895 @@
+{
+  "prices": [
+    {
+      "securityId": "5130927",
+      "date": "2026-12-24",
+      "price": "238.61",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-23",
+      "price": "236.24",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-22",
+      "price": "238.72",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-21",
+      "price": "241.85",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-18",
+      "price": "243.72",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-17",
+      "price": "242.19",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-16",
+      "price": "236.06",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-15",
+      "price": "233.00",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-14",
+      "price": "232.54",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-11",
+      "price": "226.54",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-10",
+      "price": "225.33",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-09",
+      "price": "228.67",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-08",
+      "price": "229.44",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-24",
+      "price": "103.45",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-23",
+      "price": "103.07",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-22",
+      "price": "101.18",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-21",
+      "price": "102.36",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-18",
+      "price": "102.57",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-17",
+      "price": "101.66",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-16",
+      "price": "98.70",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-15",
+      "price": "98.84",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-14",
+      "price": "102.51",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-11",
+      "price": "103.39",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-10",
+      "price": "104.23",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-09",
+      "price": "105.64",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-08",
+      "price": "105.95",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-24",
+      "price": "111.73",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-23",
+      "price": "110.79",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-22",
+      "price": "111.79",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-21",
+      "price": "113.88",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-18",
+      "price": "111.39",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-17",
+      "price": "110.34",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-16",
+      "price": "109.65",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-15",
+      "price": "108.76",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-14",
+      "price": "107.61",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-11",
+      "price": "102.97",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-10",
+      "price": "102.40",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-09",
+      "price": "102.95",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-08",
+      "price": "101.15",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-24",
+      "price": "480.85",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-23",
+      "price": "474.03",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-22",
+      "price": "472.60",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-21",
+      "price": "469.76",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-18",
+      "price": "475.67",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-17",
+      "price": "474.45",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-16",
+      "price": "471.32",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-15",
+      "price": "473.31",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-14",
+      "price": "472.24",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-11",
+      "price": "468.04",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-10",
+      "price": "467.77",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-09",
+      "price": "470.25",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-08",
+      "price": "474.59",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-23",
+      "price": "87.62",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-22",
+      "price": "89.55",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-21",
+      "price": "93.93",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-17",
+      "price": "88.43",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-16",
+      "price": "83.48",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-15",
+      "price": "83.15",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-14",
+      "price": "79.84",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-10",
+      "price": "80.65",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-09",
+      "price": "83.75",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-08",
+      "price": "81.88",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-23",
+      "price": "282.62",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-22",
+      "price": "310.26",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-21",
+      "price": "284.63",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-17",
+      "price": "273.33",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-16",
+      "price": "247.62",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-15",
+      "price": "230.12",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-14",
+      "price": "242.68",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-10",
+      "price": "290.88",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-09",
+      "price": "294.76",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-08",
+      "price": "296.38",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-24",
+      "price": "159.37",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-23",
+      "price": "159.36",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-22",
+      "price": "159.34",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-21",
+      "price": "159.32",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-18",
+      "price": "159.31",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-17",
+      "price": "159.28",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-16",
+      "price": "159.27",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-15",
+      "price": "159.25",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-14",
+      "price": "159.24",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-11",
+      "price": "159.22",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-10",
+      "price": "159.20",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-09",
+      "price": "159.19",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-08",
+      "price": "159.18",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-02",
+      "price": "227.3",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-03",
+      "price": "234.37",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-04",
+      "price": "234.56",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-07",
+      "price": "229.59",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-02",
+      "price": "105.81",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-03",
+      "price": "107.03",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-04",
+      "price": "105.98",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-07",
+      "price": "104.05",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-02",
+      "price": "100.6",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-03",
+      "price": "101.78",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-04",
+      "price": "102.45",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-07",
+      "price": "99.94",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-02",
+      "price": "468.54",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-03",
+      "price": "481.72",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-04",
+      "price": "483.07",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-07",
+      "price": "470.36",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-02",
+      "price": "80.47",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-03",
+      "price": "88.06",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-07",
+      "price": "82.42",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-02",
+      "price": "346.05",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-03",
+      "price": "316.94",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-07",
+      "price": "291.3",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-02",
+      "price": "159.1",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-03",
+      "price": "159.1",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-04",
+      "price": "159.12",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-07",
+      "price": "159.14",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    }
+  ],
+  "fx": [],
+  "fetchFailures": [],
+  "fetchCheckedAt": "2026-12-26T21:31:10+00:00"
+}

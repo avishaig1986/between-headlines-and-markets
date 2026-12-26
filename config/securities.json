@@ -1,0 +1,72 @@
+[
+  {
+    "id": "5130927",
+    "name": "קרן טכנולוגיה בתל אביב",
+    "type": "mutual_fund",
+    "currency": "ILS",
+    "provider": "tase",
+    "quoteUnit": "agorot",
+    "trackingStart": "2026-12-22",
+    "funderUrl": "https://www.funder.co.il/fund/5130927"
+  },
+  {
+    "id": "5137161",
+    "name": "קסם אקטיב שורט דולר פי 2",
+    "type": "mutual_fund",
+    "currency": "ILS",
+    "provider": "tase",
+    "quoteUnit": "agorot",
+    "trackingStart": "2026-12-22",
+    "funderUrl": "https://www.funder.co.il/fund/5137161"
+  },
+  {
+    "id": "5141189",
+    "name": "קרן תעשיות ביטחוניות",
+    "type": "mutual_fund",
+    "currency": "ILS",
+    "provider": "tase",
+    "quoteUnit": "agorot",
+    "trackingStart": "2026-12-23",
+    "funderUrl": "https://www.funder.co.il/fund/5141189"
+  },
+  {
+    "id": "5102876",
+    "name": "הראל תשתיות ישראל",
+    "type": "mutual_fund",
+    "currency": "ILS",
+    "provider": "tase",
+    "quoteUnit": "agorot",
+    "trackingStart": "2026-12-23",
+    "funderUrl": "https://www.funder.co.il/fund/5102876"
+  },
+  {
+    "id": "5141718",
+    "name": "תכלית Quantum Computing",
+    "type": "mutual_fund",
+    "currency": "ILS",
+    "provider": "tase",
+    "quoteUnit": "agorot",
+    "trackingStart": "2026-12-24",
+    "funderUrl": "https://www.funder.co.il/fund/5141718"
+  },
+  {
+    "id": "5141841",
+    "name": "קרן חשיפה לנפט",
+    "type": "mutual_fund",
+    "currency": "ILS",
+    "provider": "tase",
+    "quoteUnit": "agorot",
+    "trackingStart": "2026-12-24",
+    "funderUrl": "https://www.funder.co.il/fund/5141841"
+  },
+  {
+    "id": "5103510",
+    "name": "קרן כספית",
+    "type": "mutual_fund",
+    "currency": "ILS",
+    "provider": "tase",
+    "quoteUnit": "agorot",
+    "trackingStart": "2026-12-26",
+    "funderUrl": "https://www.funder.co.il/fund/5103510"
+  }
+]
