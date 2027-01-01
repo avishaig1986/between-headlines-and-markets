@@ -1087,9 +1087,65 @@
       "currency": "ILS",
       "quoteUnit": "agorot",
       "source": "tase"
+    },
+    {
+      "securityId": "5130927",
+      "date": "2026-12-31",
+      "price": "234.65",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5137161",
+      "date": "2026-12-31",
+      "price": "98.55",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141189",
+      "date": "2026-12-31",
+      "price": "107.77",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5102876",
+      "date": "2026-12-31",
+      "price": "465.75",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141718",
+      "date": "2026-12-30",
+      "price": "87.49",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5141841",
+      "date": "2026-12-30",
+      "price": "245.1",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
+    },
+    {
+      "securityId": "5103510",
+      "date": "2026-12-31",
+      "price": "159.44",
+      "currency": "ILS",
+      "quoteUnit": "agorot",
+      "source": "tase"
     }
   ],
   "fx": [],
   "fetchFailures": [],
-  "fetchCheckedAt": "2026-12-31T07:37:18+00:00"
+  "fetchCheckedAt": "2027-01-01T00:14:56+00:00"
 }
